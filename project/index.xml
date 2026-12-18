@@ -17,7 +17,7 @@
       <link>https://sebastianstier.com/project/airesil/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://sebastianstier.com/project/airesil/</guid>
-      <description>&lt;p&gt;&lt;img alt=&#34;airesil&#34; src=&#34;https://sebastianstier.com/files/airesil.png&#34;&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;img src=&#34;https://sebastianstier.com/files/airesil.png&#34; alt=&#34;airesil&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;summary&#34;&gt;Summary&lt;/h2&gt;
 &lt;p&gt;How to improve the resilience of individuals and societies in times of crises is a key question for public health. Research into resilience as the maintenance or quick recovery of mental health after major life events has so far primarily been based on panel surveys. Yet, the disadvantages of established measurements might bias results in several ways: (i) some life events are underreported due to recall bias, and the time gap between reported life events and survey participation is often unknown and varies individually, and (ii) life events themselves can lead to incomplete or missing responses.&lt;/p&gt;
 &lt;p&gt;This project will address both problems through an Artificial Intelligence (AI)-powered survey infrastructure that combines survey and web tracking data collected in the new GESIS Panel.dbd with open-source Large Language Models (LLMs). First, we will detect the onset of major life events (e.g., health events, divorce) from web browsing behavior using theory-informed machine learning and link these measures with repeated responses to survey items from resilience research. Second, we will handle missing data in rating scales and free-text responses by building LLM-proxies that role-play a set of “characters’’ and simulate their survey responses through fine-tuning and in-context learning. Third, we will analyze resilient responses after major life events and the predictive value of psychosocial resilience factors for mental responses by comparing (i) survey-based measures used in resilience research with (ii) the augmented measures obtained from our AI-powered infrastructure. This comparison will assess the added value of our AI approach and shed light on potential biases of findings in resilience research.&lt;/p&gt;
@@ -33,7 +33,7 @@
       <link>https://sebastianstier.com/project/negative-campaigning/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://sebastianstier.com/project/negative-campaigning/</guid>
-      <description>&lt;p&gt;&lt;img alt=&#34;nc_surveys&#34; src=&#34;https://sebastianstier.com/files/nc_surveys.png&#34;&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;img src=&#34;https://sebastianstier.com/files/nc_surveys.png&#34; alt=&#34;nc_surveys&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;summary&#34;&gt;Summary&lt;/h2&gt;
 &lt;p&gt;Research on negative campaigning (NC), i.e., verbal attacks on political opponents, has gained considerable attention in recent years. Studies suggest that NC can have dysfunctional consequences for democracy (e.g. polarization, declining trust in politics). This applies in particular to negative campaign strategies that attack an opponent personally or in an uncivil manner. However, the causes and effects of NC have rarely been analyzed outside of the United States. This project, jointly led with 
 &lt;a href=&#34;https://www.uni-koblenz-landau.de/de/landau/fb6/sowi/pw/abteilung/politische-kommunikation/team/Maier&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jürgen Maier&lt;/a&gt; (University of Koblenz-Landau) and 
@@ -60,11 +60,24 @@
     </item>
     
     <item>
+      <title>RIDLOP -- Research Infrastructure for Data from Large Online Platforms</title>
+      <link>https://sebastianstier.com/project/ridlop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://sebastianstier.com/project/ridlop/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://sebastianstier.com/files/ridlop.png&#34; alt=&#34;ridlop&#34;&gt;&lt;/p&gt;
+&lt;h2 id=&#34;summary&#34;&gt;Summary&lt;/h2&gt;
+&lt;p&gt;On online platforms, users leave digital traces such as clicks, search queries, content or purchase decisions. These data open up research on democracy, social cohesion, health, the economy and sustainability. Yet data access has remained unsystematic, dependent on individual platforms, and limited to fragments of actual use.&lt;/p&gt;
+&lt;p&gt;RIDLOP (Research Infrastructure for Data from Large Online Platforms) is an infrastructure project of GESIS &amp;ndash; Leibniz Institute for the Social Sciences. As the first research infrastructure of its kind in Germany and Europe, RIDLOP acquires data from large online platforms, archives them with secure data access possibilities and makes them available for secondary use by researchers. RIDLOP creates the foundation for robust research on the effects of online platforms on society, the economy and democracy, and strengthens the capacity of policymakers and the public to respond to the digital transformation on robust scientific evidence.&lt;/p&gt;
+&lt;p&gt;The BMFTR funds an 18-month phase for the preparation of RIDLOP. With the seed funding, we will establish the conceptual, legal, organizational and technical foundations of the infrastructure. Key deliverables will include a first working prototype of the Trusted Research Environment, legal procedures and templates for data donation studies and the coordination with national and European partner infrastructures.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Tracking the effects of negative political communication during election campaigns in online and offline communication environments</title>
       <link>https://sebastianstier.com/project/web-track/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://sebastianstier.com/project/web-track/</guid>
-      <description>&lt;p&gt;&lt;img alt=&#34;voters&#34; src=&#34;https://sebastianstier.com/files/webtrack_design.png&#34;&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;img src=&#34;https://sebastianstier.com/files/webtrack_design.png&#34; alt=&#34;voters&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;summary&#34;&gt;Summary&lt;/h2&gt;
 &lt;p&gt;During election campaigns, many of the political messages citizens receive are negative – be it via strategic negative campaigning, media coverage or uncivil online conversations. Many studies in political communication and psychology have already focused on the effects of negativity on citizens’ reactions, e.g., attention and emotions, evaluation of politicians, or voting behavior. Most of these studies, however, investigated citizens’ political communication in isolation focusing on just one channel. Studies that focus on effects of negative information received from mass media as well as interpersonal communication environments online and offline (in the following MIC), are to the best of our knowledge non-existent – despite the obvious interactions in terms of processes and effects.&lt;/p&gt;
 &lt;p&gt;In addition, most studies on negativity in campaigns either focus on traditional explanations of its effects on political outcomes through survey self-reports or they try to analyze the information processing of negative information, mostly within experimental designs. It has hardly been possible to observe the effects of negativity on fast-lived variables like attention and emotions in-situ and to analyze its effects on political outcomes in an integrated research design. As a consequence, the state of research regarding the overall impact of negative political communication on important political outcomes such as evaluation of political actors, voting behavior and affective polarization so far has been fairly inconclusive.&lt;/p&gt;
@@ -79,7 +92,7 @@
       <link>https://sebastianstier.com/project/online-populism/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://sebastianstier.com/project/online-populism/</guid>
-      <description>&lt;p&gt;&lt;img alt=&#34;voters&#34; src=&#34;https://sebastianstier.com/files/voters.png&#34;&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;img src=&#34;https://sebastianstier.com/files/voters.png&#34; alt=&#34;voters&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;summary&#34;&gt;Summary&lt;/h2&gt;
 &lt;p&gt;Scholars highlight several mechanisms of how digital media might benefit populists: (1) populist parties use digital media to bypass media gatekeepers that tend to obfuscate and filter their populist message; (2) social network sites such as Facebook and Twitter open up direct channels of communication between populist parties and voters/supporters, thereby bringing to life a core promise of the populist worldview; (3) social media are conducive to the spread of misinformation and disinformation that are core components in the communication strategies of populist parties; and (4) mainstream media amplify populist actors&amp;rsquo; online contents as they are reliable providers of scandals and have a massive news value.&lt;/p&gt;
 &lt;p&gt;Together with the other two PIs 
